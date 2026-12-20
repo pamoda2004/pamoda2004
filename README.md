@@ -4,7 +4,7 @@
 
 <h1>Hi, I'm Pamoda 👋</h1>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=39FF88&vCenter=true&width=420&lines=Full+Stack+Developer+Intern;CS+%26+AI+Undergraduate+%40+NIBM;Flutter+%7C+Next.js+%7C+Python;Turning+ideas+into+working+products" alt="Typing intro" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=900&color=39FF88&vCenter=true&width=420&lines=Full+Stack+Developer;CS+%26+AI+Undergraduate+%40+NIBM;Flutter+%7C+Next.js+%7C+Python;Turning+ideas+into+working+products" alt="Typing intro" />
 
 <br/>
 
